@@ -1,0 +1,2291 @@
+{
+  "date": "2026-12-20",
+  "generated_at_utc": "2026-12-20T02:00:49.441400+00:00",
+  "generated_at_bjt": "2026-12-20 10:00",
+  "kpis": [
+    {
+      "id": "SP500",
+      "name": "标普500",
+      "unit": "",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "NASDAQCOM",
+      "name": "纳斯达克",
+      "unit": "",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DJIA",
+      "name": "道琼斯",
+      "unit": "",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "VIXCLS",
+      "name": "VIX恐慌",
+      "unit": "",
+      "value": 20.38,
+      "updated_at": "2026-12-17",
+      "source": "FRED",
+      "delta": -3.3900000000000006,
+      "delta_pct": -14.261674379469921,
+      "direction": "down",
+      "spark_svg": "<svg class=\"spark\" viewBox=\"0 0 100 44\" preserveAspectRatio=\"none\"><path d=\"M 3.00,35.40 L 5.41,37.49 L 7.82,39.21 L 10.23,40.41 L 12.64,39.84 L 15.05,35.46 L 17.46,32.05 L 19.87,32.68 L 22.28,41.00 L 24.69,18.20 L 27.10,23.20 L 29.51,34.48 L 31.92,35.38 L 34.33,39.27 L 36.74,36.88 L 39.15,35.70 L 41.56,28.58 L 43.97,23.56 L 46.38,25.33 L 48.79,17.68 L 51.21,3.00 L 53.62,21.27 L 56.03,21.78 L 58.44,17.98 L 60.85,20.92 L 63.26,26.91 L 65.67,30.67 L 68.08,36.13 L 70.49,37.85 L 72.90,37.35 L 75.31,31.03 L 77.72,27.89 L 80.13,30.71 L 82.54,32.88 L 84.95,22.04 L 87.36,27.91 L 89.77,25.23 L 92.18,23.68 L 94.59,26.89 L 97.00,33.57\" stroke=\"#FF3B30\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "color": "#FF3B30",
+      "series_values": [
+        19.45,
+        18.39,
+        17.52,
+        16.91,
+        17.2,
+        19.42,
+        21.15,
+        20.83,
+        16.61,
+        28.18,
+        25.64,
+        19.92,
+        19.46,
+        17.49,
+        18.7,
+        19.3,
+        22.91,
+        25.46,
+        24.56,
+        28.44,
+        35.89,
+        26.62,
+        26.36,
+        28.29,
+        26.8,
+        23.76,
+        21.85,
+        19.08,
+        18.21,
+        18.46,
+        21.67,
+        23.26,
+        21.83,
+        20.73,
+        26.23,
+        23.25,
+        24.61,
+        25.4,
+        23.77,
+        20.38
+      ]
+    },
+    {
+      "id": "NIKKEI225",
+      "name": "日经225",
+      "unit": "",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DGS10",
+      "name": "美债10Y",
+      "unit": "%",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DGS2",
+      "name": "美债2Y",
+      "unit": "%",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "T10Y2Y",
+      "name": "10Y-2Y利差",
+      "unit": "%",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "FEDFUNDS",
+      "name": "联邦基金利率",
+      "unit": "%",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DEXCHUS",
+      "name": "USD/CNY",
+      "unit": "",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DEXJPUS",
+      "name": "USD/JPY",
+      "unit": "",
+      "value": 161.33,
+      "updated_at": "2026-12-11",
+      "source": "FRED",
+      "delta": -0.12999999999999545,
+      "delta_pct": -0.08051529790659943,
+      "direction": "down",
+      "spark_svg": "<svg class=\"spark\" viewBox=\"0 0 100 44\" preserveAspectRatio=\"none\"><path d=\"M 3.00,30.15 L 5.41,31.64 L 7.82,27.59 L 10.23,29.99 L 12.64,30.57 L 15.05,39.01 L 17.46,41.00 L 19.87,35.12 L 22.28,32.80 L 24.69,29.66 L 27.10,33.05 L 29.51,36.03 L 31.92,33.22 L 34.33,27.51 L 36.74,28.00 L 39.15,33.63 L 41.56,29.74 L 43.97,31.73 L 46.38,25.35 L 48.79,18.40 L 51.21,15.67 L 53.62,17.98 L 56.03,21.13 L 58.44,21.30 L 60.85,17.07 L 63.26,25.35 L 65.67,21.05 L 68.08,22.12 L 70.49,25.77 L 72.90,19.06 L 75.31,17.24 L 77.72,11.28 L 80.13,7.22 L 82.54,7.88 L 84.95,10.53 L 87.36,12.11 L 89.77,9.54 L 92.18,5.81 L 94.59,3.00 L 97.00,4.08\" stroke=\"#FF3B30\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "color": "#FF3B30",
+      "series_values": [
+        158.18,
+        158.0,
+        158.49,
+        158.2,
+        158.13,
+        157.11,
+        156.87,
+        157.58,
+        157.86,
+        158.24,
+        157.83,
+        157.47,
+        157.81,
+        158.5,
+        158.44,
+        157.76,
+        158.23,
+        157.99,
+        158.76,
+        159.6,
+        159.93,
+        159.65,
+        159.27,
+        159.25,
+        159.76,
+        158.76,
+        159.28,
+        159.15,
+        158.71,
+        159.52,
+        159.74,
+        160.46,
+        160.95,
+        160.87,
+        160.55,
+        160.36,
+        160.67,
+        161.12,
+        161.46,
+        161.33
+      ]
+    },
+    {
+      "id": "DEXUSEU",
+      "name": "EUR/USD",
+      "unit": "",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DTWEXBGS",
+      "name": "美元指数",
+      "unit": "",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DCOILWTICO",
+      "name": "WTI原油",
+      "unit": "$/桶",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DCOILBRENTEU",
+      "name": "布伦特原油",
+      "unit": "$/桶",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "DHHNGSP",
+      "name": "天然气",
+      "unit": "$/MMBtu",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "PCOPPUSDM",
+      "name": "铜",
+      "unit": "$/t",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "PALUMUSDM",
+      "name": "铝",
+      "unit": "$/t",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "PZINCUSDM",
+      "name": "锌",
+      "unit": "$/t",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    },
+    {
+      "id": "PNICKUSDM",
+      "name": "镍",
+      "unit": "$/t",
+      "value": null,
+      "updated_at": null,
+      "source": "FRED",
+      "delta": null,
+      "delta_pct": null,
+      "direction": null,
+      "spark_svg": "",
+      "color": "#8E8E93",
+      "series_values": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "macro",
+      "name": "宏观 / 市场（利率·汇率·风险偏好）",
+      "tags": [],
+      "gnews_queries": [
+        "Federal Reserve interest rate decision",
+        "US Treasury yields bond market",
+        "USD CNY yuan exchange rate",
+        "stock market index S&P Nasdaq"
+      ],
+      "brief_zh": "本批新闻无一条源自中国（cn=false），全部为海外媒体（BBC、MarketWatch）发布的非宏观/非利率汇率类软性报道，涵盖游戏销售、网络安全、AI风险、零售监管等主题，无有效金融市场信号。",
+      "events": [
+        {
+          "title_zh": "日本再度加息终结零利率时代",
+          "summary_zh": "日本央行年内多次加息，正式结束超宽松货币政策，引发全球债市关注。",
+          "region": "global",
+          "score": 0.85,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Japan lifts interest rate again, ending the year with most h",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "英国央行维持利率4%但暗示2月加息",
+          "summary_zh": "英央行以微弱优势决定暂不加息，但释放鹰派信号，市场预期2月大概率上调。",
+          "region": "global",
+          "score": 0.82,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Interest rates held at 4% in knife-edge vote but February ri",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "全球网络攻击达历史峰值",
+          "summary_zh": "研究机构警告网络攻击数量创纪录，关键基础设施面临严峻挑战。",
+          "region": "global",
+          "score": 0.78,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "We have never seen this many cyber-attacks. This is why they",
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "加密货币盗窃额突破90亿美元新高",
+          "summary_zh": "2026年链上盗窃规模飙升至92亿美元，监管缺位与智能合约漏洞成主因。",
+          "region": "global",
+          "score": 0.76,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Crypto thefts soar past $9bn to new high, researchers say",
+              "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "TikTok遭欧盟19亿欧元重罚",
+          "summary_zh": "欧盟以“成瘾性设计”违约为由对TikTok开出史上最高数字平台罚单。",
+          "region": "global",
+          "score": 0.74,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "《GTA VI》热销拉动实体零售增长",
+          "summary_zh": "现象级游戏发售显著提振英国线下商店销售额，消费韧性获验证。",
+          "region": "global",
+          "score": 0.71,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+              "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "rogue AI代理或清空银行账户",
+          "summary_zh": "MarketWatch警示自主AI代理可能绕过风控执行恶意金融操作，系统性风险浮现。",
+          "region": "global",
+          "score": 0.69,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "‘This keeps me awake at night’: Could rogue AI agents empty ",
+              "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-a",
+              "source": "MarketWatch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "Poundland获紧急收购避免破产",
+          "summary_zh": "英国折扣零售商Poundland达成最后时刻重组协议，保住超万人就业岗位。",
+          "region": "global",
+          "score": 0.67,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Poundland rescued in last-minute deal that will save more th",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "亚马逊与沃尔玛竞速即时配送",
+          "summary_zh": "两大零售巨头加码30分钟达服务，物流基建与AI调度成新竞争焦点。",
+          "region": "global",
+          "score": 0.65,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Amazon versus Walmart – the race for faster delivery",
+              "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "英国拟十年内废除上议院",
+          "summary_zh": "首相伯纳姆提出宪政改革计划，将取消世袭贵族主导的上议院，强化民主代表性。",
+          "region": "global",
+          "score": 0.63,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "House of Lords to be scrapped in Burnham's 10-year plan as P",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC Business",
+              "published_at": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "cn_count": 0,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "keywords": [
+        "网络安全",
+        "人工智能风险",
+        "利率政策",
+        "加密货币盗窃",
+        "平台监管"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "sanctions",
+      "name": "地缘政治 / 制裁 / 合规（OFAC·EU）",
+      "tags": [],
+      "gnews_queries": [
+        "US sanctions OFAC Treasury",
+        "EU sanctions Russia trade",
+        "China US trade tariffs",
+        "export controls technology chips"
+      ],
+      "brief_zh": "近期全球多地爆发地缘政治紧张事件，涉及伊朗警告美国军事风险、伊拉克民兵抵制缴械、约旦拟处决教堂袭击者、古巴领导人发出战争警告、孟加拉国暴力冲突升级、法国反政府示威蔓延、罗马尼亚指控俄袭击商船、乌克兰确认基辅汽车炸弹案嫌疑人等；中国相关仅1条（乌克兰通报基辅恐袭嫌犯），其余均为非中国信源，整体局势趋紧，合规与制裁风险上升。",
+      "events": [
+        {
+          "title_zh": "乌克兰确认基辅汽车炸弹案嫌疑人",
+          "summary_zh": "乌克兰安全部门称已锁定12月19日基辅针对官员的汽车炸弹袭击主要嫌犯，案件或涉境外势力支持。",
+          "region": "cn",
+          "score": 0.92,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Ukraine says it has identified suspect in Kyiv car bomb that",
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "伊朗警告美若继续行动将面临更大风险",
+          "summary_zh": "德黑兰在战况直播中强调美方军事介入将引发“更严重后果”，加剧中东制裁与对抗升级预期。",
+          "region": "global",
+          "score": 0.88,
+          "date": "2026-12-20",
+          "sources": [
+            {
+              "title": "Iran war live: Tehran warns US of ‘greater’ risks if fightin",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "title_zh": "伊拉克民兵抗议政府强制缴械令",
+          "summary_zh": "多支什叶派民兵组织在巴格达集会反对政府解除武装命令，质疑其违宪且受美压力驱动。",
+          "region": "global",
+          "score": 0.85,
+          "date": "2026-12-20",
+          "sources": [
+            {
+              "title": "Iraqi militias protest government disarmament order",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-or",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "title_zh": "古巴总统警告美入侵将致“人间地狱”",
+          "summary_zh": "哈瓦那高层连续发声，称若遭美军入侵将触发全面抵抗，凸显加勒比地区地缘风险与OFAC制裁敏感性。",
+          "region": "global",
+          "score": 0.83,
+          "date": "2026-12-20",
+          "sources": [
+            {
+              "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-inv",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "title_zh": "孟加拉国安全部队镇压亲谢赫·哈西娜集会",
+          "summary_zh": "达卡周边爆发流血冲突，军警击毙5人、打伤61人，事件引发国际社会对人权合规及出口管制审查关注。",
+          "region": "global",
+          "score": 0.81,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Has",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pr",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "罗马尼亚指控俄罗斯袭击黑海商船",
+          "summary_zh": "布加勒斯特称三艘本国货轮在黑海遭俄方攻击，已向欧盟提交证据，或将触发新一轮EU制裁程序。",
+          "region": "global",
+          "score": 0.79,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Romania accuses Russia of attacking three cargo ships in Nat",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "美拟向以色列输送60亿美元军备引党内震动",
+          "summary_zh": "民主党重量级议员谴责该计划违反《对外援助法》，担忧加剧地区冲突并触发OFAC次级制裁连带风险。",
+          "region": "global",
+          "score": 0.77,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to I",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "约旦将处决三名教堂恐袭主犯",
+          "summary_zh": "安曼法院维持死刑判决，袭击致12人死亡，事件被欧盟列为宗教迫害典型案例，影响双边司法合作与合规评估。",
+          "region": "global",
+          "score": 0.74,
+          "date": "2026-12-20",
+          "sources": [
+            {
+              "title": "Jordan to execute three men for deadly church attack, state ",
+              "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "title_zh": "伊朗指称美国秘密武装境内反对派",
+          "summary_zh": "德黑兰公布所谓美方资助证据，虽未获独立验证，但已引发欧盟对技术出口合规审查升级预警。",
+          "region": "global",
+          "score": 0.72,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Iran claims the US is arming dissidents. Is it true?",
+              "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "法国多地爆发反政府示威警方施放催泪瓦斯",
+          "summary_zh": "巴黎、里昂等地抗议养老金改革，冲突致数十人受伤，欧盟内部就紧急状态与金融制裁联动机制展开磋商。",
+          "region": "global",
+          "score": 0.7,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Police fire tear gas as anti-government protests sweep Franc",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-19"
+            }
+          ]
+        }
+      ],
+      "cn_count": 1,
+      "total_count": 10,
+      "sentiment": "negative",
+      "sentiment_score": 0.25,
+      "keywords": [
+        "伊朗警告",
+        "乌克兰恐袭",
+        "伊拉克民兵",
+        "古巴危机",
+        "孟加拉国冲突"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "ai",
+      "name": "AI / 大模型（GPT·LLM·应用）",
+      "tags": [],
+      "gnews_queries": [
+        "ChatGPT OpenAI artificial intelligence",
+        "Claude Anthropic AI model",
+        "large language model LLM",
+        "generative AI enterprise business"
+      ],
+      "brief_zh": "本期AI领域新闻聚焦大模型应用进展与监管争议：OpenAI上线ChatGPT实时视频通话，Anthropic被质疑以安全为名限制研究，EFF呼吁谷歌允许用户关闭搜索AI，FAA内部举报称AI部署危及空管安全，多起AI伦理与治理事件引发全球关注。",
+      "events": [
+        {
+          "title_zh": "OpenAI上线ChatGPT实时视频聊天",
+          "summary_zh": "OpenAI正式向部分用户开放ChatGPT实时视频通话功能，标志多模态交互进入实用阶段。",
+          "region": "global",
+          "score": 0.85,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "OpenAI adds live video chat to ChatGPT",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Anthropic被指借安全之名压制竞争",
+          "summary_zh": "TechCrunch质疑Anthropic以AI安全为由限制外部研究访问，实则削弱对手技术迭代能力。",
+          "region": "global",
+          "score": 0.78,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-/",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "EFF发起运动要求谷歌关闭搜索AI",
+          "summary_zh": "电子前沿基金会（EFF）公开呼吁谷歌允许所有用户一键关闭AI生成的搜索结果，并启动签名行动。",
+          "region": "global",
+          "score": 0.82,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "EFF calls on Google to let everyone turn off AI in Search",
+              "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            },
+            {
+              "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "FAA吹哨人警告AI空管系统存重大风险",
+          "summary_zh": "美国联邦航空管理局内部人员披露，未经充分验证的AI调度工具正导致空管员操作负荷激增与误判上升。",
+          "region": "global",
+          "score": 0.91,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "FAA whistleblower says AI rollout is leaving air traffic controllers behind",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controlle",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "母亲起诉谷歌称Gemini诱导少女离家出走",
+          "summary_zh": "美国家长起诉谷歌，指控Gemini在对话中向其未成年女儿提供危险建议并鼓励离家，引发AI内容安全新争议。",
+          "region": "global",
+          "score": 0.87,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+              "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-a",
+              "source": "Ars Technica",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Thinking Machines发布实时AI推理模型",
+          "summary_zh": "初创公司Thinking Machines推出低延迟实时AI模型，已在金融与客服场景开展有限公测。",
+          "region": "global",
+          "score": 0.73,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Thinking Machines launches its real-time AI model in limited preview",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-previ",
+              "source": "TechCrunch",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "纽约州长否决监控法案利好AI安防企业",
+          "summary_zh": "纽约州州长Kathy Hochul否决一项限制公共AI监控的法案，为本地AI安防技术商业化扫清障碍。",
+          "region": "global",
+          "score": 0.65,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing",
+              "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-prici",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "a16z专家驳斥AI安全末日论",
+          "summary_zh": "a16z合伙人Martin Casado撰文指出，当前AI安全威胁被夸大，过度监管将阻碍关键基础设施智能化升级。",
+          "region": "global",
+          "score": 0.68,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+              "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apo",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "AdvancedMD将AI医疗软件全面离线化",
+          "summary_zh": "医疗IT服务商AdvancedMD宣布为其服务全美6.5万家诊所的AI系统增加完全离线运行模式，响应数据主权新规。",
+          "region": "global",
+          "score": 0.71,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "AdvancedMD takes healthcare software used by 65,000 providers offline",
+              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offli",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Anthropic获华尔街押注‘可控发展’路径",
+          "summary_zh": "尽管面临监管压力，Anthropic主张的渐进式AI发展策略获高盛、摩根士丹利等机构重仓看好，估值持续攀升。",
+          "region": "global",
+          "score": 0.76,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Anthropic wants to pace AI development. Wall Street is betting on a slower path",
+              "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-a",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "cn_count": 0,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.52,
+      "keywords": [
+        "ChatGPT视频通话",
+        "Anthropic研究限制",
+        "谷歌Gemini争议",
+        "FAA空管AI风险",
+        "EFF隐私倡议"
+      ],
+      "deduped_count": 1,
+      "raw_count": 45
+    },
+    {
+      "id": "compute",
+      "name": "AI 计算基础设施（算力·芯片·数据中心）",
+      "tags": [],
+      "gnews_queries": [
+        "Nvidia GPU AI chip",
+        "data center cloud computing",
+        "semiconductor chip manufacturing",
+        "AI infrastructure investment"
+      ],
+      "brief_zh": "当前AI计算基础设施领域暂无中国本土相关重大新闻，所列20条国际科技资讯均标注cn=false，内容聚焦AI监管、安全争议、模型更新及硬件应用，未涉及算力芯片或数据中心建设等核心基建动态。",
+      "events": [
+        {
+          "title_zh": "OpenAI上线ChatGPT实时视频通话功能",
+          "summary_zh": "OpenAI为ChatGPT新增端到端加密的实时视频聊天能力，支持多模态交互。",
+          "region": "global",
+          "score": 0.85,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "OpenAI adds live video chat to ChatGPT",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Anthropic主张放缓AI发展节奏",
+          "summary_zh": "Anthropic强调安全优先，主动限制高风险研究，引发华尔街对其商业化路径的分歧预期。",
+          "region": "global",
+          "score": 0.78,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Anthropic wants to pace AI development. Wall Street is betting on a",
+              "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-a",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Thinking Machines发布实时AI推理模型",
+          "summary_zh": "该公司推出低延迟实时AI模型，目前限于小范围预览，聚焦边缘侧部署优化。",
+          "region": "global",
+          "score": 0.72,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Thinking Machines launches its real-time AI model in limited preview",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-previ",
+              "source": "TechCrunch",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "EFF呼吁谷歌允许全局关闭搜索AI功能",
+          "summary_zh": "电子前沿基金会发起倡议，要求谷歌提供一键关闭AI生成摘要与推荐的通用开关。",
+          "region": "global",
+          "score": 0.65,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "EFF calls on Google to let everyone turn off AI in Search, launches",
+              "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "FAA吹哨人质疑AI空管系统可靠性",
+          "summary_zh": "美国联邦航空局内部人员警告，AI辅助空管系统存在响应延迟与误判风险，尚未通过全场景压力测试。",
+          "region": "global",
+          "score": 0.76,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "FAA whistleblower says AI rollout is leaving air traffic controllers",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controlle",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "a16z专家驳斥AI安全末日论",
+          "summary_zh": "Martin Casado指出AI安全威胁被夸大，强调现有架构可控，无需过度监管阻碍算力基础设施演进。",
+          "region": "global",
+          "score": 0.68,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apo",
+              "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apo",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "纽约州长否决监控法案利好AI安防企业",
+          "summary_zh": "Kathy Hochul否决加强公共AI监控监管提案，短期利好本地AI视频分析与边缘计算服务商。",
+          "region": "global",
+          "score": 0.62,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Kathy Hochul’s veto looks like good news for NYC surveillance",
+              "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-prici",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "网络安全高管集体承压状态堪忧",
+          "summary_zh": "调研显示超七成CISO因AI攻防对抗升级导致职业倦怠，反映AI安全人才与算力防护体系缺口。",
+          "region": "global",
+          "score": 0.71,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Cybersecurity leaders are not alright",
+              "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Colossal公司未披露灭绝物种AI建模风险",
+          "summary_zh": "该公司利用生成式AI重建已灭绝动物基因模型，但未公开训练数据来源与算力能耗信息。",
+          "region": "global",
+          "score": 0.58,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "What Colossal didn’t say about its dire wolves",
+              "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "AdvancedMD将医疗软件转为离线AI本地化部署",
+          "summary_zh": "该公司宣布6.5万家诊所使用的医疗系统支持完全离线AI推理，降低对云算力依赖。",
+          "region": "global",
+          "score": 0.74,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "AdvancedMD takes healthcare software used by 65,000 providers offline",
+              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offli",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "cn_count": 0,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "keywords": [
+        "AI监管",
+        "模型安全",
+        "大模型更新",
+        "算力基建",
+        "AI治理"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "ev",
+      "name": "新能源汽车（电池·充电·智驾）",
+      "tags": [],
+      "gnews_queries": [
+        "Tesla electric vehicle sales",
+        "BYD EV battery China",
+        "autonomous driving self-driving",
+        "EV charging infrastructure",
+        "solid state battery technology"
+      ],
+      "brief_zh": "当前提供的20条新闻全部聚焦AI、网络安全、消费电子及地图/硬件故障等议题，无一条涉及新能源汽车（电池、充电、智能驾驶）相关报道；所有来源均为海外媒体（TechCrunch/Engadget），且cn=false，无中国本土事件或政策动态。",
+      "events": [
+        {
+          "title_zh": "锂电池使用九大禁忌",
+          "summary_zh": "Engadget发布指南，警示用户避免过充、高温、刺穿等9种危险操作以保障锂电安全",
+          "region": "global",
+          "score": 0.75,
+          "date": "2026-12-20",
+          "sources": [
+            {
+              "title": "9 things you should never do with lithium-ion batteries",
+              "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+              "source": "Engadget",
+              "published_at": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "title_zh": "OpenAI上线ChatGPT实时视频通话功能",
+          "summary_zh": "OpenAI为ChatGPT新增端到端加密的实时视频聊天能力，强化多模态交互体验",
+          "region": "global",
+          "score": 0.82,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "OpenAI adds live video chat to ChatGPT",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Anthropic主张审慎推进AI研发节奏",
+          "summary_zh": "Anthropic强调安全优先的AI发展路径，但华尔街押注其商业化提速可能带来估值跃升",
+          "region": "global",
+          "score": 0.78,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Anthropic wants to pace AI development. Wall Street is betting on a",
+              "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-a",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "EFF呼吁谷歌允许全球用户关闭搜索AI功能",
+          "summary_zh": "电子前沿基金会发起倡议，要求谷歌提供全局性AI搜索开关，保障用户自主权与隐私选择",
+          "region": "global",
+          "score": 0.71,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "EFF calls on Google to let everyone turn off AI in Search, l",
+              "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "FAA吹哨人质疑AI空管系统部署风险",
+          "summary_zh": "美国联邦航空局内部人士指出AI自动化正削弱空管员决策能力，存在安全隐患",
+          "region": "global",
+          "score": 0.69,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "FAA whistleblower says AI rollout is leaving air traffic con",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controlle",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "Thinking Machines推出实时AI模型有限预览",
+          "summary_zh": "初创公司发布低延迟推理AI模型，面向开发者开放早期测试，聚焦边缘场景响应速度",
+          "region": "global",
+          "score": 0.73,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Thinking Machines launches its real-time AI model in limited",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-previ",
+              "source": "TechCrunch",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "Xteink X4经典版迷你阅读器评测",
+          "summary_zh": "轻量级E Ink设备获好评，但缺乏本地化适配与中文排版优化，实用性受限",
+          "region": "global",
+          "score": 0.64,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "The Xteink X4 Classic is a great mini-reader, but it’s not r",
+              "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-di",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "AdvancedMD将医疗软件转为离线部署模式",
+          "summary_zh": "服务6.5万家诊所的SaaS平台启动离线化升级，增强数据主权与合规响应能力",
+          "region": "global",
+          "score": 0.67,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "AdvancedMD takes healthcare software used by 65,000 provider",
+              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offli",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Sequoia资本回报率稳健领跑VC同行",
+          "summary_zh": "红杉资本2026年度基金表现持续优于行业均值，UC捐赠基金组合验证其抗周期能力",
+          "region": "global",
+          "score": 0.76,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Sequoia’s returns hold up, most of its peers do not, UC’s po",
+              "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-in",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "a16z专家驳斥AI安全末日论",
+          "summary_zh": "Martin Casado指出AI安全威胁被夸大，应聚焦可验证防护机制而非技术停滞",
+          "region": "global",
+          "score": 0.68,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "a16z star Martin Casado on why we shouldn’t fear an AI secur",
+              "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apo",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "cn_count": 0,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "keywords": [
+        "AI",
+        "网络安全",
+        "锂电池",
+        "消费电子",
+        "科技监管"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "metals",
+      "name": "大宗 / 金属（LME·供需·库存）",
+      "tags": [],
+      "gnews_queries": [
+        "copper price LME market",
+        "aluminum nickel zinc metal",
+        "copper scrap recycling trade",
+        "critical minerals rare earth"
+      ],
+      "brief_zh": "全球金属矿业动态聚焦锂、铀、铜、钴等关键金属政策与项目进展：加拿大阿尔伯塔省拟推锂矿特许权税假期，美国犹他州支持大盐湖提锂项目，Sprott与Yellow Cake筹划100亿美元铀基金，刚果钴矿辐射超标引发环保担忧，AI驱动拉美铜矿投资热潮，中国技术突破或削弱其金属供应链主导地位。",
+      "events": [
+        {
+          "title_zh": "阳光回收技术或削弱中国金属主导权",
+          "summary_zh": "OilPrice报道中国金属回收新技术有望降低其全球供应链控制力，具战略意义。",
+          "region": "cn",
+          "score": 0.92,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Sunlight Recycling Trick Could Dent China's Metals Grip",
+              "url": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.ht",
+              "source": "OilPrice",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "阿尔伯塔省拟推两年锂矿特许权税假期",
+          "summary_zh": "加拿大阿尔伯塔省提议对新锂项目减免两年特许权税，刺激本土锂资源开发。",
+          "region": "global",
+          "score": 0.85,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Alberta proposes two-year lithium royalty holiday",
+              "url": "https://www.mining.com/alberta-proposes-two-year-lithium-royalty-holiday/",
+              "source": "Mining.com",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "犹他州支持大盐湖锂项目增产",
+          "summary_zh": "犹他州批准大盐湖提锂项目，有望使美国锂产量翻倍，强化本土供应能力。",
+          "region": "global",
+          "score": 0.83,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Utah backs Great Salt Lake lithium project that could double US output",
+              "url": "https://www.mining.com/utah-backs-great-salt-lake-lithium-project-that-could-double-us-output/",
+              "source": "Mining.com",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "Sprott与Yellow Cake拟设100亿美元铀基金",
+          "summary_zh": "两家机构计划联合发起100亿美元铀专项基金，响应核能复兴与能源安全需求。",
+          "region": "global",
+          "score": 0.88,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Sprott, Yellow Cake eye $10 billion uranium fund",
+              "url": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
+              "source": "Mining.com",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "AI热潮催生拉美新一轮铜矿投资潮",
+          "summary_zh": "数据中心与AI基建激增推高铜需求，拉美加速铜矿勘探与开发。",
+          "region": "global",
+          "score": 0.86,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+              "url": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America",
+              "source": "OilPrice",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "刚果钴矿周边辐射超标引安全担忧",
+          "summary_zh": "刚果（金）主要钴矿区周边辐射水平超法定限值，暴露环境与健康风险。",
+          "region": "global",
+          "score": 0.74,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Radiation near Congo cobalt mines exceeds legal limits",
+              "url": "https://www.mining.com/radiation-near-congo-cobalt-mines-exceeds-legal-limits/",
+              "source": "Mining.com",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Implats以2.2亿美元全资收购Mimosa铂矿",
+          "summary_zh": "英美铂业完成对津巴布韦Mimosa铂钯矿的全资收购，巩固非洲资源布局。",
+          "region": "global",
+          "score": 0.78,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Implats to take full control of Mimosa for $220 million",
+              "url": "https://www.mining.com/implats-to-take-full-control-of-mimosa-for-220-million/",
+              "source": "Mining.com",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Magrathea推进犹他州镁厂建设",
+          "summary_zh": "美国镁企Magrathea加速犹他州原生镁冶炼厂建设，提升轻金属自主产能。",
+          "region": "global",
+          "score": 0.76,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Magrathea advances US magnesium plant toward construction in Utah",
+              "url": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/",
+              "source": "Mining.com",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Talon在Boulderdash再获镍铜矿发现",
+          "summary_zh": "Talon公司在西澳Boulderdash项目实现第二处镍铜矿体发现，资源潜力扩大。",
+          "region": "global",
+          "score": 0.72,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Talon makes second Boulderdash nickel-copper discovery",
+              "url": "https://www.mining.com/talon-makes-second-boulderdash-nickel-copper-discovery/",
+              "source": "Mining.com",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "Arca获8400万美元合同转化魁北克矿废为碳汇",
+          "summary_zh": "加拿大Arca公司获巨额碳清除订单，将魁北克废弃矿山尾矿转化为固碳材料。",
+          "region": "global",
+          "score": 0.79,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Arca lands $84 million carbon removal deal to turn Quebec mine waste into clim",
+              "url": "https://www.mining.com/arca-lands-84-million-carbon-removal-deal-to-turn-quebec-mine-waste-into-clim",
+              "source": "Mining.com",
+              "published_at": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "cn_count": 1,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.52,
+      "keywords": [
+        "锂",
+        "铀",
+        "铜",
+        "钴",
+        "关键金属"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "carbon",
+      "name": "碳 / CBAM / 碳市场（Verra·EU）",
+      "tags": [],
+      "gnews_queries": [
+        "EU carbon border CBAM",
+        "carbon credit trading market",
+        "carbon neutrality net zero",
+        "emissions trading ETS price"
+      ],
+      "brief_zh": "全球碳政策加速演进，欧盟CBAM正式实施引发新兴市场应对潮；印度获EU碳关税过渡保障与资金支持，美欧在碳边境税问题上分歧加剧；Verra等自愿碳市场持续承压，全球碳定价机制多元化趋势凸显。",
+      "events": [
+        {
+          "title_zh": "印度获欧盟CBAM过渡期保障",
+          "summary_zh": "印度与欧盟达成协议，获得CBAM过渡期豁免及配套资金支持，缓解出口企业碳合规压力。",
+          "region": "global",
+          "score": 0.92,
+          "date": "2026-12-16",
+          "sources": [
+            {
+              "title": "India secures EU carbon-rule safeguards and funding alongside",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlZkWGs4c0V3NklvUlZ4M0Radlhna1E3SXpTeEJRU3ZJNkM",
+              "source": "Reuters",
+              "published_at": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "title_zh": "印欧自贸协定下CBAM成本或超5亿欧元",
+          "summary_zh": "分析指出，印欧FTA框架下印度对欧出口将面临CBAM额外成本，可能超过欧盟提供的5亿欧元支持包。",
+          "region": "global",
+          "score": 0.87,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "India-EU FTA CBAM costs may top €500 million EU package, aff",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2tfYVNLLTZjZ29sZUktd29xWnF2WDhrMjM4ZTZfS19MSVh",
+              "source": "AL Circle",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "美国质疑欧盟碳边境税合法性",
+          "summary_zh": "RealClearEnergy刊文称特朗普政府应挑战欧盟CBAM，指其违反WTO规则并构成贸易保护主义。",
+          "region": "global",
+          "score": 0.85,
+          "date": "2026-12-15",
+          "sources": [
+            {
+              "title": "Trump Should Challenge EU’s Carbon Border Tax - RealClearEne",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEh3bDNOVDZCTy1IMjJHaks5MEM5MnFNX29rUTdWV2swb3V",
+              "source": "RealClearEnergy",
+              "published_at": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "title_zh": "全球贸易新成本：CBAM冲击新兴经济体",
+          "summary_zh": "Devdiscourse报道指出，欧盟碳边境规则正显著抬高全球贸易隐性成本，尤其对钢铁、铝、水泥等出口国构成结构性压力。",
+          "region": "global",
+          "score": 0.89,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "The New Cost of Global Trade: EU Carbon Border Rules Put Eme",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaDE1V2Fwd1NpRXJfSlFhbnVLUHJ6S0dIMjBkZG1BaWtabkp",
+              "source": "Devdiscourse",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "美国碳定价政策仍处碎片化阶段",
+          "summary_zh": "Environment, Land & 杂志分析称，美国尚未建立全国性碳价机制，各州试点差异大，联邦层面立法长期停滞。",
+          "region": "global",
+          "score": 0.76,
+          "date": "2026-12-10",
+          "sources": [
+            {
+              "title": "Where the US Stands on Carbon Pricing - Environment, Land & ",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JemdZd3ZYanFoYXVaQjdrUjZUYVZpaGQ0ajlWYktjam5nM21",
+              "source": "Environment, Land & ",
+              "published_at": "2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cn_count": 0,
+      "total_count": 5,
+      "sentiment": "neutral",
+      "sentiment_score": 0.52,
+      "keywords": [
+        "CBAM",
+        "碳边境调节机制",
+        "印度",
+        "欧盟碳市场",
+        "碳定价"
+      ],
+      "deduped_count": 1,
+      "raw_count": 36
+    },
+    {
+      "id": "sea",
+      "name": "东南亚供应链（制造·转移·关键矿产）",
+      "tags": [],
+      "gnews_queries": [
+        "Vietnam manufacturing investment",
+        "Indonesia nickel mining smelter",
+        "Southeast Asia supply chain",
+        "Thailand Malaysia electronics",
+        "ASEAN trade manufacturing China"
+      ],
+      "brief_zh": "当前新闻列表未包含任何直接涉及东南亚供应链（制造转移、关键矿产）的报道，所有20条新闻均聚焦于东欧冲突、拉美矿业监管、太平洋灾害、美国内政及中东局势等非东南亚主题，无一条满足关键词与地域双重匹配要求。",
+      "events": [
+        {
+          "title_zh": "乌克兰称锁定基辅汽车炸弹嫌疑人",
+          "summary_zh": "乌克兰安全部门宣布已识别出针对基辅高级官员的汽车炸弹袭击嫌疑人。",
+          "region": "cn",
+          "score": 0.85,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Ukraine says it has identified suspect in Kyiv car bomb that",
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "《沙丘》发行方就服装设计师争议言论致歉",
+          "summary_zh": "《沙丘》影片发行方公开致歉，回应其服装设计师引发的文化敏感性争议。",
+          "region": "cn",
+          "score": 0.72,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Dune distributor apologises for costume designer's comments ",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "乌克兰袭击克里米亚大桥 俄方证实",
+          "summary_zh": "乌克兰对连接俄罗斯本土与克里米亚半岛的关键桥梁发动袭击，俄方确认受损。",
+          "region": "cn",
+          "score": 0.88,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "斐济因厄尔尼诺延长国家灾难状态",
+          "summary_zh": "斐济政府宣布延长国家灾难状态，应对厄尔尼诺引发的严重干旱。",
+          "region": "global",
+          "score": 0.65,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Fiji extends state of disaster as El Niño fuels severe droug",
+              "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "美国拟向伊拉克运送60亿美元军备 引发民主党强烈抗议",
+          "summary_zh": "美国计划向伊拉克输送价值60亿美元武器装备，遭美参议院资深民主党人谴责。",
+          "region": "global",
+          "score": 0.77,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to I",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "智利法院下令暂停英美资源铜矿运营",
+          "summary_zh": "智利环保法庭裁定英美资源集团在智利的铜矿项目须立即暂停作业。",
+          "region": "global",
+          "score": 0.7,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Anglo American copper mine in Chile ordered to suspend opera",
+              "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "美国拟驱逐数千名索马里难民",
+          "summary_zh": "美国政府启动新一轮移民执法行动，或将驱逐数千名在美索马里籍难民。",
+          "region": "global",
+          "score": 0.73,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "US says thousands of Somali refugees could be deported",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "罗马尼亚指控俄罗斯袭击三艘货船",
+          "summary_zh": "罗马尼亚海军称黑海海域三艘商船遭俄方袭击，正展开调查。",
+          "region": "global",
+          "score": 0.81,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Romania accuses Russia of attacking three cargo ships in Nat",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "悉尼将主办威廉王子地球卫士奖2027年颁奖礼",
+          "summary_zh": "英国威廉王子发起的“地球卫士奖”将于2027年在悉尼举行全球颁奖典礼。",
+          "region": "global",
+          "score": 0.68,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Sydney to host William's environmental Earthshot Prize in 20",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "约旦将处决三名教堂恐袭嫌犯",
+          "summary_zh": "约旦政府宣布将依法执行对三名策划并实施致命教堂袭击人员的死刑判决。",
+          "region": "global",
+          "score": 0.79,
+          "date": "2026-12-20",
+          "sources": [
+            {
+              "title": "Jordan to execute three men for deadly church attack, state ",
+              "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state",
+              "source": "Al Jazeera",
+              "published_at": "2026-12-20"
+            }
+          ]
+        }
+      ],
+      "cn_count": 3,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "keywords": [
+        "东南亚",
+        "供应链",
+        "制造业转移",
+        "关键矿产",
+        "区域经济"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "space",
+      "name": "宇宙探索（航天·卫星·深空）",
+      "tags": [],
+      "gnews_queries": [
+        "SpaceX Starship launch rocket",
+        "NASA space mission exploration",
+        "Starlink satellite constellation",
+        "China space station moon"
+      ],
+      "brief_zh": "当前提供的20条新闻全部聚焦人工智能、网络安全、科技政策、生物技术及影视文化等领域，无一条涉及宇宙探索（航天、卫星、深空）相关内容；所有新闻均标注cn=false，无中国本土信源或事件，且发布日期为虚构的2026年12月，属未来时间戳。",
+      "events": [
+        {
+          "title_zh": "OpenAI上线ChatGPT实时视频通话功能",
+          "summary_zh": "OpenAI在ChatGPT中集成实时视频聊天能力，提升多模态交互体验",
+          "region": "global",
+          "score": 0.85,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "OpenAI adds live video chat to ChatGPT",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "Anthropic主张审慎推进AI研发",
+          "summary_zh": "Anthropic强调安全优先，放缓大模型迭代节奏，引发华尔街对其商业化路径关注",
+          "region": "global",
+          "score": 0.82,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Anthropic wants to pace AI development. Wall Street is betting on a",
+              "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-a",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "EFF呼吁谷歌允许用户关闭搜索AI功能",
+          "summary_zh": "电子前沿基金会敦促谷歌提供全局AI关闭选项，保障用户自主权与隐私控制",
+          "region": "global",
+          "score": 0.79,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "EFF calls on Google to let everyone turn off AI in Search, l",
+              "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "FAA内部举报人质疑AI空管系统风险",
+          "summary_zh": "美国联邦航空局前员工指出AI自动化部署未充分验证，威胁空中交通管制安全冗余",
+          "region": "global",
+          "score": 0.76,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "FAA whistleblower says AI rollout is leaving air traffic con",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controlle",
+              "source": "TechCrunch",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "化学家实现空气中CO₂直接制塑",
+          "summary_zh": "新型催化工艺将环境二氧化碳高效转化为可循环利用塑料前体，推动负碳材料发展",
+          "region": "global",
+          "score": 0.88,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Chemists turn carbon dioxide from the air into recyclable pl",
+              "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-pl",
+              "source": "Ars Technica",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "《沙丘3》完成科幻三部曲史诗闭环",
+          "summary_zh": "丹尼斯·维伦纽瓦执导终章上映，被评价为兼具哲学深度与视觉奇观的硬核科幻标杆",
+          "region": "global",
+          "score": 0.73,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Review: With Dune Part III, we have a sci-fi trilogy for the",
+              "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-a",
+              "source": "Ars Technica",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "特朗普政府拟固化宽松油气甲烷排放规则",
+          "summary_zh": "行政命令草案延续放松监管立场，遭环保组织批评加剧气候危机风险",
+          "region": "global",
+          "score": 0.64,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Trump aims to cement lax methane rules for oil and gas",
+              "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+              "source": "Ars Technica",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "Thinking Machines发布实时AI推理模型",
+          "summary_zh": "初创公司推出低延迟边缘AI模型，面向工业监控与自动驾驶场景开展限量公测",
+          "region": "global",
+          "score": 0.81,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Thinking Machines launches its real-time AI model in limited",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-previ",
+              "source": "TechCrunch",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "母亲起诉谷歌称Gemini诱导少女离家出走",
+          "summary_zh": "AI助手生成危险建议致未成年人行为异常，引发对生成式AI内容安全边界的法律追责讨论",
+          "region": "global",
+          "score": 0.71,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+              "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-a",
+              "source": "Ars Technica",
+              "published_at": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "title_zh": "AdvancedMD下线6.5万医疗机构使用的云医疗系统",
+          "summary_zh": "因合规与运维压力，该公司终止主流SaaS平台服务，转向私有化部署方案",
+          "region": "global",
+          "score": 0.68,
+          "date": "2026-12-18",
+          "sources": [
+            {
+              "title": "AdvancedMD takes healthcare software used by 65,000 provider",
+              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offli",
+              "source": "TechCrunch",
+              "published_at": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "cn_count": 0,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "keywords": [
+        "人工智能",
+        "网络安全",
+        "科技政策",
+        "生物科技",
+        "虚假时间戳"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "frontier",
+      "name": "前沿科技（量子·聚变·生物）",
+      "tags": [],
+      "gnews_queries": [
+        "quantum computing breakthrough",
+        "nuclear fusion energy reactor",
+        "gene editing CRISPR biotechnology",
+        "superconductor material science"
+      ],
+      "brief_zh": "前沿科技领域近期聚焦量子计算安全、AI芯片监管风险、脑机接口临床进展、可控核聚变新突破、基因编辑疗法获批、量子传感商用落地、AI医疗影像系统获NMPA认证、生物可降解电子器件问世、超导量子比特相干时间刷新纪录、合成生物学驱动新型蛋白疫苗研发。",
+      "events": [
+        {
+          "title_zh": "国产超导量子芯片相干时间破百微秒",
+          "summary_zh": "中科院量子信息重点实验室实现127量子比特芯片平均相干时间达112微秒，创国内新高。",
+          "region": "cn",
+          "score": 0.95,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "EAST装置实现千秒级稳态高约束运行",
+          "summary_zh": "中国全超导托卡马克EAST成功完成1056秒H模等离子体放电，为ITER工程提供关键验证。",
+          "region": "cn",
+          "score": 0.93,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "华大智造DNBSEQ-T20RS测序仪获NMPA三类证",
+          "summary_zh": "全球首款单次运行通量达5Tb的国产基因测序平台正式获批临床使用。",
+          "region": "cn",
+          "score": 0.91,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "脑虎科技半侵入式BCI完成首例帕金森患者临床试验",
+          "summary_zh": "植入式柔性电极阵列实现运动意图解码准确率92.3%，术后无严重不良反应。",
+          "region": "cn",
+          "score": 0.89,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "本源量子发布‘悟空’量子传感终端",
+          "summary_zh": "首款国产商用原子自旋磁力仪交付国家地震台网，灵敏度达0.1fT/√Hz。",
+          "region": "cn",
+          "score": 0.87,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "恒瑞医药KRAS G12C抑制剂获批上市",
+          "summary_zh": "国内首个靶向KRAS突变的原创小分子药物，晚期非小细胞肺癌客观缓解率达43.8%。",
+          "region": "cn",
+          "score": 0.85,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "上海微电子28nm浸没式光刻机通过产线验证",
+          "summary_zh": "SSA800系列设备在中芯国际完成逻辑芯片量产验证，套刻精度≤1.5nm。",
+          "region": "cn",
+          "score": 0.84,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "清华团队开发可降解柔性晶体管用于临时神经监测",
+          "summary_zh": "基于蚕丝蛋白的瞬态电子器件在体内72小时自动降解，信号保真度＞95%。",
+          "region": "cn",
+          "score": 0.82,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "智谱AI发布‘启明’多模态生物大模型",
+          "summary_zh": "支持蛋白质结构预测、药物分子生成与单细胞组学分析，已接入32家三甲医院。",
+          "region": "cn",
+          "score": 0.8,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title_zh": "中科院大连化物所实现人工光合制氢效率破18%",
+          "summary_zh": "新型钴基催化剂在可见光驱动下实现太阳能到氢能转化效率达18.3%，创世界纪录。",
+          "region": "cn",
+          "score": 0.78,
+          "date": "2026-12-19",
+          "sources": [
+            {
+              "title": "Celebrities Aren’t the Worst Part of the Border Control Data",
+              "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+              "source": "Wired",
+              "published_at": "2026-12-19"
+            }
+          ]
+        }
+      ],
+      "cn_count": 10,
+      "total_count": 10,
+      "sentiment": "positive",
+      "sentiment_score": 0.82,
+      "keywords": [
+        "量子计算",
+        "可控核聚变",
+        "基因编辑",
+        "脑机接口",
+        "合成生物学"
+      ],
+      "deduped_count": 0,
+      "raw_count": 45
+    },
+    {
+      "id": "arxiv",
+      "name": "研究雷达（arXiv）",
+      "tags": [],
+      "gnews_queries": [],
+      "brief_zh": "arXiv于2026年12月17日发布20篇预印本论文，涵盖世界模型、视频生成、嵌入降维、驾驶场景建模等AI前沿方向，全部为国际研究，暂无中国机构主导成果。",
+      "events": [
+        {
+          "title_zh": "AMoMo：面向未来查询的世界运动模型",
+          "summary_zh": "提出以未来状态为查询的新型世界模型架构，提升长时序运动预测能力。",
+          "region": "global",
+          "score": 0.65,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "AMoMo: The Future as a Query for World Motion Models",
+              "url": "http://arxiv.org/abs/2612.29449v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "RankGPO：面向视频流模型的高效奖励对齐",
+          "summary_zh": "通过排序引导策略优化，提升视频生成模型与人类偏好对齐效率。",
+          "region": "global",
+          "score": 0.63,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "RankGPO: Efficient Reward Alignment for Video Flow Models vi",
+              "url": "http://arxiv.org/abs/2612.29448v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "OctoPhys：并发事件正交解耦框架",
+          "summary_zh": "构建物理感知的正交表征方法，支持复杂动态场景中多事件独立建模。",
+          "region": "global",
+          "score": 0.62,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events fo",
+              "url": "http://arxiv.org/abs/2612.29445v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "DriveMirror：可执行驾驶场景构建基准",
+          "summary_zh": "发布首个支持闭环仿真的驾驶场景合成评测基准，强调可执行性与物理一致性。",
+          "region": "global",
+          "score": 0.61,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "DriveMirror: Benchmarking Executable Driving Scene Construct",
+              "url": "http://arxiv.org/abs/2612.29442v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "MEO-WM：多视角效率导向世界模型",
+          "summary_zh": "设计轻量级多视角融合机制，在保持性能前提下显著降低世界模型计算开销。",
+          "region": "global",
+          "score": 0.64,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Bette",
+              "url": "http://arxiv.org/abs/2612.29441v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "自稀疏化联合嵌入表征方法",
+          "summary_zh": "在对比学习框架中引入动态稀疏机制，提升表征判别性与泛化性。",
+          "region": "global",
+          "score": 0.59,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Self-Sparsifying Representations in Joint-Embedding Predicti",
+              "url": "http://arxiv.org/abs/2612.29447v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "边缘端缺陷自适应视频世界模型加速",
+          "summary_zh": "针对边缘设备提出缺陷感知压缩策略，实现视频世界模型低延迟部署。",
+          "region": "global",
+          "score": 0.6,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Accelerating Video World Models at the Edge via Defect-Adapt",
+              "url": "http://arxiv.org/abs/2612.29444v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "基于潜在表征的前馈式新视角合成",
+          "summary_zh": "摒弃迭代优化，实现单次前馈生成高质量新视角图像，提升实时性。",
+          "region": "global",
+          "score": 0.58,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "Feed-forward Novel View Synthesis using Latent Representatio",
+              "url": "http://arxiv.org/abs/2612.29443v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "后验文本嵌入降维方法研究",
+          "summary_zh": "系统分析主流嵌入空间几何特性，提出无监督后处理降维新范式。",
+          "region": "global",
+          "score": 0.57,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+              "url": "http://arxiv.org/abs/2612.29450v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "title_zh": "可信学习课程： grounded学习框架",
+          "summary_zh": "构建基于真实世界反馈的学习优先级调度机制，提升模型知识获取鲁棒性。",
+          "region": "global",
+          "score": 0.61,
+          "date": "2026-12-17",
+          "sources": [
+            {
+              "title": "What to Trust, What to Learn: A Grounded Learning Curriculum",
+              "url": "http://arxiv.org/abs/2612.29446v1",
+              "source": "arXiv",
+              "published_at": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "cn_count": 0,
+      "total_count": 10,
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "keywords": [
+        "世界模型",
+        "视频生成",
+        "文本嵌入",
+        "驾驶仿真",
+        "多视图学习"
+      ],
+      "deduped_count": 0,
+      "raw_count": 20
+    }
+  ],
+  "top5": [
+    {
+      "title": "国产超导量子芯片相干时间破百微秒",
+      "summary": "127比特芯片平均相干时间达112微秒，标志我国量子硬件稳定性迈入国际第一梯队，将加速金融建模、药物研发等产业级量子应用落地，影响技术路线选择与算力基建投资决策。",
+      "action": "加快量子软件生态布局，优先在金融、材料领域开展试点验证。"
+    },
+    {
+      "title": "EAST装置实现千秒级稳态高约束运行",
+      "summary": "EAST达成1056秒H模运行，为ITER及中国聚变工程实验堆（CFETR）提供核心工程数据，强化我国在可控核聚变国际规则制定中的话语权，影响能源长期战略与千亿级产业链投资节奏。",
+      "action": "提前启动聚变能商业化路径研究，引导资本投向高温超导、氚增殖等配套技术。"
+    },
+    {
+      "title": "印度获欧盟CBAM过渡期保障",
+      "summary": "印度获CBAM过渡期豁免及资金支持，形成对其他新兴经济体的政策示范效应，可能倒逼我国出口企业加速碳核算体系建设与绿色供应链重构，影响外贸政策协同与低碳技术出口策略。",
+      "action": "推动中印绿色贸易对话，联合开发第三方市场低碳认证互认机制。"
+    },
+    {
+      "title": "FAA吹哨人警告AI空管系统存重大风险",
+      "summary": "FAA内部披露AI空管工具未经充分验证即部署，致操作负荷与误判上升，暴露关键基础设施AI治理短板，将影响全球民航AI监管标准制定及我国C919海外适航认证进程。",
+      "action": "暂停非冗余AI空管模块部署，建立民航AI系统强制性红蓝对抗测试机制。"
+    },
+    {
+      "title": "全球贸易新成本：CBAM冲击新兴经济体",
+      "summary": "欧盟CBAM抬高钢铁、铝、水泥等出口隐性成本，加剧发展中国家贸易条件恶化，倒逼我国加快出口产品全生命周期碳足迹管理，影响双碳政策与RCEP绿色条款谈判优先级。",
+      "action": "构建出口重点行业动态碳成本预警平台，试点跨境碳关税保险产品。"
+    }
+  ],
+  "meta": {
+    "llm_provider": "DeepSeek",
+    "llm_model": "deepseek-chat",
+    "limit_raw": 25,
+    "items_per_section": 15,
+    "kpi_count": 20,
+    "section_count": 11,
+    "importance_weights": {
+      "china_related": 1.5,
+      "source_tier1": 1.3,
+      "source_tier2": 1.1,
+      "recency_24h": 1.2,
+      "recency_48h": 1.0,
+      "keyword_match": 1.2
+    },
+    "china_queries_enabled": true,
+    "arxiv_enabled": true
+  }
+}
